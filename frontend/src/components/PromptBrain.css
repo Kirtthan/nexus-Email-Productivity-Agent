@@ -1,0 +1,173 @@
+.prompt-brain {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+    overflow: hidden;
+}
+
+.prompt-brain-header {
+    padding: var(--space-xl) var(--space-lg);
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.prompt-brain-header h3 {
+    font-size: 20px;
+    margin-bottom: var(--space-xs);
+    color: var(--text-primary);
+}
+
+.prompt-brain-header p {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.prompt-list {
+    padding: var(--space-lg);
+    border-bottom: 1px solid var(--bg-tertiary);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    background: var(--bg-secondary);
+}
+
+.prompt-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--bg-primary);
+    border: 1px solid var(--bg-tertiary);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: left;
+}
+
+.prompt-item:hover {
+    border-color: var(--accent-sand);
+    transform: translateX(4px);
+}
+
+.prompt-item.active {
+    border-color: var(--accent-blue);
+    background: linear-gradient(135deg, #DBEAFE 0%, var(--bg-primary) 100%);
+    box-shadow: var(--shadow-sm);
+}
+
+.prompt-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.prompt-info {
+    flex: 1;
+}
+
+.prompt-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.prompt-category {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.default-badge {
+    font-size: 10px;
+    padding: 3px 8px;
+    background: var(--accent-sand);
+    color: var(--text-primary);
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.prompt-editor {
+    flex: 1;
+    padding: var(--space-lg);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.editor-header h4 {
+    font-size: 18px;
+    color: var(--text-primary);
+}
+
+.editor-actions {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.save-message {
+    padding: var(--space-md);
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+    font-size: 14px;
+    text-align: center;
+}
+
+.save-message.success {
+    background: #D1FAE5;
+    color: #065F46;
+    border: 1px solid #10B981;
+}
+
+.save-message.error {
+    background: #FEE2E2;
+    color: #991B1B;
+    border: 1px solid #EF4444;
+}
+
+.prompt-textarea {
+    flex: 1;
+    padding: var(--space-lg);
+    background: var(--bg-secondary);
+    border: 1px solid var(--bg-tertiary);
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    font-size: 14px;
+    font-family: 'Courier New', monospace;
+    line-height: 1.6;
+    resize: vertical;
+    min-height: 300px;
+    transition: all var(--transition-fast);
+}
+
+.prompt-textarea:focus {
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+    outline: none;
+}
+
+.prompt-help {
+    background: linear-gradient(135deg, #FEF3C7 0%, var(--bg-secondary) 100%);
+    padding: var(--space-lg);
+    border-radius: var(--radius-sm);
+    border-left: 3px solid var(--accent-yellow);
+    font-size: 13px;
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+.prompt-help strong {
+    display: block;
+    margin-bottom: var(--space-xs);
+    color: var(--text-primary);
+}
